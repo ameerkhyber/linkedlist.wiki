@@ -29,7 +29,7 @@ Doubly linked list
 Circular linked list
 You can derive other linked lists from the basic ones, e.g., circular doubly linked lists. This article teaches you how to implement the singly and doubly linked list and briefly discusses the circular linked list.
 
-💡 In this article, we’ll use the Python programming language for the implementations.
+
 
 Singly-linked list
 You’re tasked with building a tool to retrieve documents connected to each other but stored at random memory locations. You’re puzzled as to what data structure to use to fit this use case, as arrays store documents sequentially. The good news is that you can use the singly linked list for this task.
